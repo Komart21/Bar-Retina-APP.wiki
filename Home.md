@@ -35,7 +35,7 @@ Balance between formality and informality: Voces has a neutral style that pairs 
 Versatility: This font is versatile enough to be used across different types of content, from menus to paragraphs and descriptions. Its low contrast between strokes makes it very comfortable to read for extended periods, which is key for a mobile app experience.
 
 ***
-[Presentacion app](https://www.figma.com/proto/kepD2I4kOVN2Du2XYku7QG/Untitled?node-id=8-191&node-type=frame&t=ItoGMhltmqzxWXVP-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A121)
+[APP Presentation](https://www.figma.com/proto/kepD2I4kOVN2Du2XYku7QG/Untitled?node-id=8-121&node-type=frame&t=F7VfoNBx2X6zkiOF-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A121)
 
 <div align="center">
     <img src="https://i.imgur.com/CoPEG3p.png" alt="Color Palette" width="400>
