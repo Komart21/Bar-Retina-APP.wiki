@@ -18,6 +18,6 @@ Additionally, we use a charcoal gray as a secondary background color, paired wit
 
 ***
 <div align="center">
-    <img src="https://i.imgur.com/03ypSGs.png" alt="Color Palette" width="400">
+    <img src="https://i.imgur.com/CoPEG3p.png" alt="Color Palette" width="400">
 </div>
 
