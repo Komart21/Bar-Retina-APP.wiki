@@ -13,7 +13,7 @@ Additionally, we use a charcoal gray as a secondary background color, paired wit
 ***
 
 <div align="center">
-    <img src="https://i.imgur.com/5weTf29.png" alt="Color Palette" width="400">
+    <img src="https://i.imgur.com/ZejsGNv.png" alt="Color Palette" width="400">
 </div>
 
 ***
