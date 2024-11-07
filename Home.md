@@ -12,5 +12,7 @@ To start, we have a beige background that creates a warm and neutral atmosphere.
 Additionally, we use a charcoal gray as a secondary background color, paired with cream white text to highlight menus where the secondary background appears
 
 ***
-
+<div align="center">
+    <img src="https://i.imgur.com/03ypSGs.png" alt="Color Palette" width="400">
+</div>
 
