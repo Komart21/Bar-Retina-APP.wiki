@@ -39,3 +39,4 @@ Versatility: This font is versatile enough to be used across different types of 
     <img src="https://i.imgur.com/CoPEG3p.png" alt="Color Palette" width="400>
 </div>
 
+https://www.figma.com/proto/kepD2I4kOVN2Du2XYku7QG/Untitled?node-id=8-121&node-type=frame&t=2xWU4IyOFaluxJqI-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A121
