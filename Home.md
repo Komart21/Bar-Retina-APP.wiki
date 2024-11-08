@@ -1,4 +1,4 @@
-**Welcome to the Bar-Retina-DESKTOP wiki!**
+**Welcome to the Bar-Retina-APP wiki!**
 <br>
 ***
 <div align="center">
@@ -40,6 +40,7 @@ Versatility: This font is versatile enough to be used across different types of 
 <div align="center">
     <img src="https://i.imgur.com/1U4M6PZ.png" alt="Color Palette" width="400>
 </div>
+<br>
 
 
 
