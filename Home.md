@@ -41,12 +41,4 @@ Versatility: This font is versatile enough to be used across different types of 
     <img src="https://i.imgur.com/1U4M6PZ.png" alt="Color Palette" width="400>
 </div>
 
-<br>
 
-[Desktop Presentation](https://www.figma.com/proto/cwsVGnw6AXFFL6NjFvAMWu/Desktop?node-id=1-462&node-type=canvas&t=2iqu2GZxuQiwTfMv-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A462)
-
-<br>
-
-<div align="center">
-    <img src="https://i.imgur.com/wG5ozVY.png" alt="Color Palette" width="400>
-</div>
