@@ -1,8 +1,40 @@
 **Welcome to the Bar-Retina-APP wiki!**
 <br>
 ***
-<div align="center">
-    <img src="https://i.imgur.com/iGsDXs6.png" alt="Color Palette" width="400">
+<div align="left">
+    <img src="https://i.imgur.com/IeCA4n7.png" alt="Main background" width="65" align="left">
+    <p>MAIN BACKGROUND - #F5F5DC</p>
+    <br>
+</div>
+<br>
+<div align="left">
+    <img src="https://i.imgur.com/qpUAD0L.png" alt="Text" width="65" align="left" align="left">
+    <p>TEXT - #000000</p>
+    <br>
+</div>
+<br>
+<div align="left">
+    <img src="https://i.imgur.com/pkkcQgv.png" alt="Buttons" width="65" align="left" align="left">
+    <p>BUTTONS - #D4AF37</p>
+    <br>
+</div>
+<br>
+<div align="left">
+    <img src="https://i.imgur.com/Mt89OsA.png" alt="details" width="65" align="left">
+    <p>DETAILS/ACCENT - #556B2F</p>
+    <br>
+</div>
+<br>
+<div align="left">
+    <img src="https://i.imgur.com/VXEGtlQ.png" alt="Secondary background" width="65" align="left">
+    <p>SECONDARY BACKGROUND - #333333</p>
+    <br>
+</div>
+<br>
+<div align="left">
+    <img src="https://i.imgur.com/ZHJP3TE.png" alt="Secondary text" width="65" align="left">
+    <p>SECONDARY TEXT - #FFFDD0</p>
+    <br>
 </div>
 <br>
 The color palette we’ve designed brings a sophisticated, screen-friendly style with an elegant, warm, and welcoming touch.
