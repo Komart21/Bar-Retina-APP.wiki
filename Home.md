@@ -13,7 +13,7 @@ Additionally, we use a charcoal gray as a secondary background color, paired wit
 ***
 
 <div align="center">
-    <img src="https://i.imgur.com/ZejsGNv.png" alt="Color Palette" width="400">
+    <img src="https://i.pinimg.com/736x/ea/ba/1d/eaba1d20eb1751b75c80dba0249b4d0e.jpg" alt="Verdana font" width="400">
 </div>
 
 **Baloo Bhaijaan for Titles in the Android Application** <br>
