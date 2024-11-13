@@ -43,7 +43,7 @@ To start, we have a beige background that creates a warm and neutral atmosphere.
 
 Additionally, we use a charcoal gray as a secondary background color, paired with cream white text to highlight menus where the secondary background appears
 ***
-**Baloo Bhaijaan for Titles in the Android Application** <br>
+## Baloo Bhaijaan for Titles in the Android Application <br>
 Reason: Friendly personality and accessibility. <br>
 
 Friendly, modern design: Baloo Bhaijaan has a rounded geometric style, which gives it a friendly, warm, and welcoming character. In a mobile application, especially one aimed at a broader or younger audience, this type of font helps create an informal and approachable feel. It's a perfect choice for titles and headings, as it not only stands out but also conveys a sense of approachability.
