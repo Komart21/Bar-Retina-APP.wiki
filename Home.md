@@ -52,7 +52,7 @@ Visibility on small screens: Despite its personality, Baloo Bhaijaan remains hig
 
 Attractive and unique: Using Baloo Bhaijaan in titles adds a unique and modern touch to the app, making it visually distinctive without sacrificing functionality. It helps establish a brand identity that's easily recognizable.
 
-**Voces for Body Text in the Android Application** <br>
+## Voces for Body Text in the Android Application <br>
 Reason: Clarity and readability for long text. <br>
 
 Clear sans-serif design: Voces is a sans-serif font that offers a clean and simple style, ideal for long-form text on small screens. Sans-serif fonts tend to be more legible on digital screens than serif fonts, especially when viewed on mobile devices.
