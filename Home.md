@@ -58,13 +58,14 @@ The Virtual POS system consists of several interconnected applications, includin
 4. **MySQL Database**
    - Stores the information about orders placed.
 
-## Additional Documentation
+## Additional Information
 
 - [Application Colors](https://github.com/Zonoik09/Bar-Retina-DESKTOP/wiki/Colors)
 - [Typography Used in Desktop](https://github.com/Zonoik09/Bar-Retina-DESKTOP/wiki/Typography)
 - [Typography Used in Android](https://github.com/Komart21/Bar-Retina-APP/wiki/Typographys)
 - [Desktop Wireframes](https://github.com/Zonoik09/Bar-Retina-DESKTOP/wiki/Wireframes)
 - [Android Wireframes](https://github.com/Komart21/Bar-Retina-APP/wiki/Wireframes)
+- [ERPs](https://github.com/Zonoik09/Bar-Retina-DESKTOP/wiki/ERPs)
 
 ---
 
