@@ -100,3 +100,11 @@ Compared to **ERPNext**, Odoo offers **more advanced marketing features**, which
 
 In short, **Odoo** provides an **effective, affordable ERP solution** tailored to the specific needs of Bar Retina.
 
+### Dashboard
+
+Below is the visual dashboard with the Bar Retina data:
+
+<div align="center">
+    <img src="https://i.imgur.com/2LqNRiG.png" alt="Verdana font" width="400">
+</div>
+
