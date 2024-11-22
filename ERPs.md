@@ -109,4 +109,77 @@ Below is the visual dashboard with the Bar Retina data:
 </div>
 
 ---
-## Business supply chain
+# Business Supply Chain
+
+## Management of Orders to Suppliers:
+
+### Name of Suppliers:
+- **Oblanca**: Main supplier of meat, fish, and cheese. It distributes fresh and frozen products of high quality.
+- **MFI Cash & Carry**: In charge of supplying all types of drinks.
+- **Bgrup**: Responsible for distributing condiments, raw materials, nuts/snacks, fruits, vegetables, and potatoes.
+
+### Product Typology:
+- **Drinks (MFI Cash & Carry)**: Waters, wines, liquors, isotonic drinks, beers...
+- **Appetizers and Snacks (Bgrup)**: Potatoes, olives, tomatoes, vegetables, and breads.
+- **Meat and Fish (Oblanca)**:
+  - **Pork meat, beef, and poultry**: Chicken, cow, and pig.
+  - **Fish**: Salmon, cod.
+  - **Cephalopods**: Octopus, squid, cuttlefish.
+
+### Process:
+Periodic orders (weekly or monthly) can be defined depending on the product rotation.
+
+For products with high turnover, such as beverages, more frequent orders can be set, while snacks and appetizers can be ordered monthly.
+
+Using an Odoo ERP system allows for automated creation of orders based on minimum stock levels, streamlining management and avoiding errors.
+
+---
+
+## Inventory Control:
+
+Adequate inventory management makes it possible to keep the necessary products available, without accumulating excesses that may involve costs or loss due to expiration.
+
+### Control Methods:
+Using an ERP with an inventory module is essential for automated tracking of incoming and outgoing products.
+
+The **FIFO (First In, First Out)** method can be applied, which ensures that the oldest products are sold first, especially relevant for snacks and foods that can expire.
+
+### ERP Functionality:
+- Set up alerts when a product's stock level is below a set minimum.
+- Generate automatic reports on available inventory and products close to expiration.
+
+---
+
+## Demand Forecast:
+
+### Data for Forecasting:
+Daily or monthly sales history is key to estimating future demand. For example, the ERP can analyze which days of the week or periods of the year (such as holidays or special events) show an increase in sales.
+
+The ERP will allow an analysis of consumption trends at Bar Retina. For example, if beer sales are higher in summer, this indicates a need for larger orders during that period.
+
+### Other Factors:
+- The best-selling products can be prioritized in orders, and additional factors such as football matches can be considered, which often increase the demand for drinks.
+
+---
+
+## Stock Management to Avoid Wastage or Excesses:
+
+Balanced stock management is crucial to avoid wastage, which could mean loss of sales, or excesses, which would generate unnecessary costs or spoilage.
+
+### Minimum and Maximum Stock:
+Define a minimum and maximum stock level for each product according to its rotation. For example, it can be established that there are always at least 10 cases of beer in stock, but no more than 30 to avoid excess storage costs.
+
+### Alert System:
+- Set up alerts in the ERP to notify when the stock is below the established minimum. For example, if the cases of wine drop below 5, the ERP will send an alert to replenish.
+- Alerts can also be defined for products approaching expiration, such as fresh snacks.
+
+### Stock Rotation:
+Knowing which products rotate faster (such as soft drinks or beer in summer) and which move more slowly (such as spirits) helps plan orders better. The ERP can provide automatic recommendations based on the historical rotation of each product.
+
+---
+
+## Webography:
+- **Bgrup**
+- **MFI Cash & Carry**
+- **Oblanca**
+
