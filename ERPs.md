@@ -105,6 +105,6 @@ In short, **Odoo** provides an **effective, affordable ERP solution** tailored t
 Below is the visual dashboard with the Bar Retina data:
 
 <div align="center">
-    <img src="https://i.imgur.com/2LqNRiG.png" alt="Verdana font" width="400">
+    <img src="https://i.imgur.com/2LqNRiG.png" alt="Verdana font" width="500">
 </div>
 
