@@ -122,7 +122,7 @@ Below is the visual dashboard with the Bar Retina data:
 - **Drinks (MFI Cash & Carry)**: Waters, wines, liquors, isotonic drinks, beers...
 - **Appetizers and Snacks (Bgrup)**: Potatoes, olives, tomatoes, vegetables, and breads.
 - **Meat and Fish (Oblanca)**:
-  - **Pork meat, beef, and poultry**: Chicken, cow, and pig.
+  - **Pork meat, beef, and poultry**: Chicken, cow, cheese and pig.
   - **Fish**: Salmon, cod.
   - **Cephalopods**: Octopus, squid, cuttlefish.
 
