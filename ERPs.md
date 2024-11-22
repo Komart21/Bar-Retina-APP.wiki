@@ -107,4 +107,5 @@ Below is the visual dashboard with the Bar Retina data:
 <div align="center">
     <img src="https://i.imgur.com/2LqNRiG.png" alt="Verdana font" width="500">
 </div>
+---
 
